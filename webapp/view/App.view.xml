@@ -1,0 +1,27 @@
+<mvc:View
+   controllerName="ui5.walkthrough.controller.App"
+   xmlns="sap.m"
+   xmlns:mvc="sap.ui.core.mvc"
+   
+>
+   <Shell >
+      <App>
+         <pages>
+            <Page title="{i18n>homePageTitle}">
+               <content>
+                  <Panel headerText="{i18n>helloPanelTitle}" class="sapUiResponsiveMargin" width="auto">
+                     <content>
+                        <Button text="{i18n>showHelloButtonText}" press=".onShowHello" class="sapUiSmallMarginEnd"></Button>
+                        <Input value="{/recipient/name}" 
+                              width="50%" 
+                              valueLiveUpdate="true"
+                              description="Hola {/recipient/name}"></Input>
+                        <Text text="Hola {/recipient/name}" class="sapUiSmallMargin"/>
+                     </content>
+                  </Panel>
+               </content>
+            </Page>
+         </pages>
+      </App>
+   </Shell>
+</mvc:View>
